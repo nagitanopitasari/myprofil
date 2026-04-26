@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio | Nagita Nopita Sari</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+        body { font-family: 'Poppins', sans-serif; scroll-behavior: smooth; }
+        
+        .bg-custom-hero {
+            background: linear-gradient(135deg, #fff5f7 0%, #f0f4ff 100%);
+        }
+
+        /* Dropdown Logic */
+        .dropdown:hover .dropdown-menu {
+            display: block;
+        }
+        
+        .card-hover {
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        .card-hover:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 25px 30px -10px rgba(139, 92, 246, 0.15);
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-800">
+
+    <nav class="flex items-center justify-between px-6 md:px-20 py-6 max-w-7xl mx-auto relative z-50">
+        <div class="text-2xl font-bold border-b-4 border-purple-600 text-gray-900 tracking-tight">Portofolio</div>
+        
+        <div class="hidden md:flex space-x-8 font-medium text-gray-600">
+            <a href="#" class="text-purple-600 border-b-2 border-purple-600 text-sm font-semibold">Beranda</a>
+            <a href="#profil" class="hover:text-purple-600 text-sm transition">Profil</a>
+            <a href="#kontak" class="hover:text-purple-600 text-sm transition">Kontak</a>
+        </div>
+
+        <div class="relative dropdown">
+            <button class="bg-purple-600 text-white px-6 py-2.5 rounded-xl font-semibold hover:bg-purple-700 transition shadow-md text-sm flex items-center space-x-2">
+                <span>HUBUNGI SAYA</span>
+                <i class="fas fa-chevron-down text-[10px]"></i>
+            </button>
+            
+            <div class="dropdown-menu hidden absolute right-0 mt-2 w-48 bg-white border border-gray-100 rounded-xl shadow-xl overflow-hidden">
+                <a href="https://wa.me/6285863512737" target="_blank" class="flex items-center space-x-3 px-4 py-3 hover:bg-purple-50 transition text-gray-700">
+                    <i class="fab fa-whatsapp text-green-500 text-lg"></i>
+                    <span class="text-sm font-medium">WhatsApp</span>
+                </a>
+                <a href="mailto:nagitanopitasari692@gmail.com" class="flex items-center space-x-3 px-4 py-3 hover:bg-purple-50 transition text-gray-700 border-t border-gray-50">
+                    <i class="fas fa-envelope text-red-400 text-lg"></i>
+                    <span class="text-sm font-medium">Email</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="bg-custom-hero min-h-[60vh] flex items-center">
+        <div class="max-w-7xl mx-auto px-6 md:px-20 grid md:grid-cols-2 gap-12 items-center">
+            <div class="order-2 md:order-1">
+                <h3 class="text-2xl font-medium mb-2 text-gray-600">Halo 👋, Saya</h3>
+                <h1 class="text-5xl md:text-7xl font-extrabold mb-8 leading-tight text-gray-900 tracking-tight">
+                    Nagita Nopita Sari
+                </h1>
+                
+                <div class="flex space-x-6 text-2xl text-gray-500">
+                    <a href="https://wa.me/6285863512737" target="_blank" class="hover:text-purple-600 transition" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    <a href="mailto:nagitanopitasari692@gmail.com" class="hover:text-purple-600 transition" title="Email"><i class="fas fa-envelope"></i></a>
+                    <a href="https://instagram.com/nagitanp.s" target="_blank" class="hover:text-purple-600 transition" title="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+
+            <div class="relative flex justify-center order-1 md:order-2">
+                <div class="w-72 h-96 md:w-80 md:h-[450px] bg-purple-600 rounded-[40px] relative z-10 overflow-hidden shadow-2xl">
+                    <img src="Foto Nagita.jpeg" alt="Nagita Nopita Sari" class="object-cover w-full h-full opacity-90">
+                </div>
+                <div class="absolute -bottom-6 -right-6 w-72 h-96 md:w-80 md:h-[450px] border-4 border-purple-200 rounded-[40px] -z-0"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="profil" class="py-24 max-w-7xl mx-auto px-6 md:px-20">
+        <div class="grid md:grid-cols-3 gap-12 items-start">
+            <div>
+                <h2 class="text-5xl font-bold leading-tight text-gray-900">Profil</h2>
+                <h2 class="text-5xl font-bold text-purple-600 mb-8">Ekspertis</h2>
+                <p class="text-gray-500 text-lg leading-relaxed border-l-4 border-purple-200 pl-4">
+                    Menggabungkan ketelitian administratif dengan wawasan teknologi informasi.
+                </p>
+            </div>
+
+            <div class="bg-white p-10 rounded-[35px] border border-gray-100 shadow-sm card-hover flex flex-col h-full">
+                <div class="bg-purple-600 text-white px-4 py-1.5 rounded-lg text-[10px] font-bold inline-block tracking-widest mb-6 w-fit uppercase">Pengalaman Kerja</div>
+                <h4 class="text-purple-600 font-bold uppercase tracking-wider mb-2 text-xs">Administrator</h4>
+                <h3 class="text-2xl font-bold text-gray-900 mb-4">PT. Laxo Global Akses</h3>
+                <ul class="text-gray-500 text-sm space-y-3 mb-6">
+                    <li class="flex items-start"><i class="fas fa-check-circle text-purple-500 mt-1 mr-2 text-xs"></i> Manajemen data administrasi digital perusahaan.</li>
+                    <li class="flex items-start"><i class="fas fa-check-circle text-purple-500 mt-1 mr-2 text-xs"></i> Pengelolaan dokumen operasional harian.</li>
+                    <li class="flex items-start"><i class="fas fa-check-circle text-purple-500 mt-1 mr-2 text-xs"></i> Koordinasi administratif lintas departemen.</li>
+                </ul>
+            </div>
+
+            <div class="bg-white p-10 rounded-[35px] border border-gray-100 shadow-sm card-hover flex flex-col h-full">
+                <div class="bg-purple-500 text-white px-4 py-1.5 rounded-lg text-[10px] font-bold inline-block tracking-widest mb-6 w-fit uppercase">Pendidikan</div>
+                <h4 class="text-purple-500 font-bold uppercase tracking-wider mb-2 text-xs">D3 Manajemen Informatika</h4>
+                <h3 class="text-2xl font-bold text-gray-900 mb-4 text-purple-900">Institut Citra Buana Indonesia</h3>
+                <p class="text-gray-500 text-sm leading-relaxed mb-6">Mempelajari pengembangan sistem informasi dan manajemen basis data untuk solusi bisnis digital.</p>
+                <div class="mt-auto text-gray-900 font-bold flex items-center text-xs">
+                    <i class="fas fa-graduation-cap mr-2 text-purple-600"></i> Mahasiswa Aktif
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="kontak" class="py-20 bg-gray-50 text-center">
+        <div class="max-w-7xl mx-auto px-6 md:px-20">
+            <h2 class="text-4xl font-bold text-gray-900 mb-12 italic">Hubungi Saya</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <a href="https://wa.me/6285863512737" target="_blank" class="bg-white p-8 rounded-3xl shadow-sm hover:shadow-md transition group border border-gray-100">
+                    <i class="fab fa-whatsapp text-3xl text-purple-600 mb-4"></i>
+                    <p class="text-[10px] text-gray-400 font-bold mb-1 uppercase tracking-widest">WhatsApp</p>
+                    <p class="font-semibold text-gray-900 group-hover:text-purple-600">+62 858-6351-2737</p>
+                </a>
+                <a href="mailto:nagitanopitasari692@gmail.com" class="bg-white p-8 rounded-3xl shadow-sm hover:shadow-md transition group border border-gray-100">
+                    <i class="fas fa-envelope text-3xl text-purple-600 mb-4"></i>
+                    <p class="text-[10px] text-gray-400 font-bold mb-1 uppercase tracking-widest">Email</p>
+                    <p class="font-semibold text-gray-900 group-hover:text-purple-600">nagitanopitasari692@gmail.com</p>
+                </a>
+                <a href="https://instagram.com/nagitanp.s" target="_blank" class="bg-white p-8 rounded-3xl shadow-sm hover:shadow-md transition group border border-gray-100">
+                    <i class="fab fa-instagram text-3xl text-purple-600 mb-4"></i>
+                    <p class="text-[10px] text-gray-400 font-bold mb-1 uppercase tracking-widest">Instagram</p>
+                    <p class="font-semibold text-gray-900 group-hover:text-purple-600">@nagitanp.s</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-10 text-center text-gray-400 text-[10px] tracking-widest uppercase">
+        <p>&copy; 2026 Nagita Nopita Sari | PT. Laxo Global Akses & ICBI</p>
+    </footer>
+
+</body>
+</html>
